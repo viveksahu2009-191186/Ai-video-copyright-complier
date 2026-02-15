@@ -1,0 +1,8 @@
+{
+  "name": "Video Copyright Compiler",
+  "description": "AI-powered video monetization checker and automatic compliance fixer for content creators.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
